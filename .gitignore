@@ -1,0 +1,34 @@
+# Backup files
+*.tar.gz
+*.tar.gz.gpg
+*.tar.gz.sha256
+*.sql
+*.sql.gz
+*.rdb
+backups/
+logs/
+
+# GPG keys (NEVER commit!)
+*.asc
+*.gpg
+*.key
+private_key*
+secret_key*
+
+# Credentials
+credentials*.json
+secrets/
+.env
+*.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+temp/
+tmp/
+*.log
+*.tmp
+*.swp
+*~
